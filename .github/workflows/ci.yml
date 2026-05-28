@@ -9,6 +9,9 @@ on:
 env:
   CONDA_BIN: /usr/share/miniconda/bin
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     runs-on: ubuntu-latest
