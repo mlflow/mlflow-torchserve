@@ -1,6 +1,6 @@
 # Deploying Text Classification model
 
-Download `train.py` and `model.py` from the [respository](https://github.com/pytorch/serve/tree/master/examples/text_classification)
+Download `train.py` and `model.py` from the [repository](https://github.com/pytorch/serve/tree/master/examples/text_classification)
 and subsequently run the following command to train the model in either CPU/GPU.
 
 CPU: `python train.py AG_NEWS --device cpu --save-model-path  model.pt --dictionary source_vocab.pt`

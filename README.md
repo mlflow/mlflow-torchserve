@@ -2,11 +2,11 @@
 
 A plugin that integrates [TorchServe](https://github.com/pytorch/serve) with MLflow pipeline.
 ``mlflow_torchserve`` enables mlflow users to deploy the  mlflow pipeline models into TorchServe .
-Command line APIs of the plugin (also accessible through mlflow's python package) makes the deployment process seamless.
+Command line APIs of the plugin (also accessible through mlflow's python package) make the deployment process seamless.
 
 ## Prerequisites
 
-Following are the list of packages which needs to be installed before running the TorchServe deployment plugin
+Following is the list of packages which need to be installed before running the TorchServe deployment plugin
 
 1. torch-model-archiver
 2. torchserve
@@ -19,7 +19,7 @@ Plugin package which is available in pypi and can be installed using
 ```bash
 pip install mlflow-torchserve
 ```
-##Installation from Source
+## Installation from Source
 
 Plugin package could also be installed from source using the following commands
 ```
@@ -51,7 +51,7 @@ plugin.create_deployment(name=<deployment name>, model_uri=<model uri>, config={
 ```
 
 ### Update deployment
-Update API can used to modify the configuration parameters such as number of workers, version etc., of an already deployed model.
+Update API can be used to modify the configuration parameters such as number of workers, version etc., of an already deployed model.
 TorchServe will make sure the user experience is seamless while changing the model in a live environment.
 
 ##### CLI
@@ -65,7 +65,7 @@ plugin.update_deployment(name=<deployment name>, config={'min-worker': <number o
 ```
 
 ### Delete deployment
-Delete an existing deployment. Excepton will be raised if the model is not already deployed.
+Delete an existing deployment. Exception will be raised if the model is not already deployed.
 
 ##### CLI
 ```shell script

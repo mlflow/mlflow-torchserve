@@ -1,4 +1,4 @@
-#Titanic features attribution analysis using Captum and TorchServe.
+# Titanic features attribution analysis using Captum and TorchServe.
 
 In this example, we will demonstrate the basic features of the [Captum](https://captum.ai/) interpretability,and serving the model on torchserve through an example model trained on the Titanic survival data. you can download the data from [titanic](https://biostat.app.vumc.org/wiki/pub/Main/DataSets/titanic3.csv)
 
@@ -11,7 +11,7 @@ you can get more details about used attributions methods used in this example
 3. [layer-attributions](https://captum.ai/docs/algorithms#layer-attribution)
  
 
-The inference service would return the prediction and  avg attribution socre of features for a given target for a input test record.
+The inference service would return the prediction and  avg attribution score of features for a given target for an input test record.
 
 ### Running the code
 
@@ -80,4 +80,4 @@ Run the below command to invoke explain for feature importance attributions on t
 mlflow deployments explain -t torchserve --name titanic --input-path  test_data/input.json
 ```
 
-this explanations command give us the average attribution for each feature. From the feature attribution information, we obtain some interesting insights regarding the importance of various features.
+this explanations command gives us the average attribution for each feature. From the feature attribution information, we obtain some interesting insights regarding the importance of various features.

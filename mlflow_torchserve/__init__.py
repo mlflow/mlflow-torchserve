@@ -70,7 +70,7 @@ class TorchServePlugin(BaseDeploymentClient):
 
     def __validate_mandatory_arguments(self):
         """
-        Validate the mandatory arguments is present if not raise exception
+        Validate the mandatory arguments are present, if not raise exception
         """
 
         if "handler" not in self.server_config:
@@ -80,7 +80,7 @@ class TorchServePlugin(BaseDeploymentClient):
         """
         Deploy the model at the model_uri to the specified target
 
-        :param name: Name of the of the model
+        :param name: Name of the model
         :param model_uri: Serialized python file [.pt or .pth]
         :param flavor: Flavor of the deployed model
         :param config: Configuration parameters like model file path, handler path
@@ -154,7 +154,7 @@ class TorchServePlugin(BaseDeploymentClient):
         """
         Delete the deployment with the name given at --name from the specified target
 
-        :param name: Name of the of the model with version number. For ex: "mnist/2.0"
+        :param name: Name of the model with version number. For ex: "mnist/2.0"
 
         :return: None
         """
@@ -176,9 +176,9 @@ class TorchServePlugin(BaseDeploymentClient):
         :param name: Name and version number of the model. Version number is optional. \n
                      Ex: "mnist" - Default version is updated based on config params \n
                      "mnist/2.0" - mnist 2.0 version is updated based on config params \n
-        :param model_uri: Model uri cannot be updated and torchserve plugin doesnt use
+        :param model_uri: Model uri cannot be updated and torchserve plugin doesn't use
                           this argument. Added to match base signature
-        :param flavor: torchserve plugin doesnt use
+        :param flavor: torchserve plugin doesn't use
                           this argument. Added to match base signature
         :param config: Configuration parameters like model file path, handler path
 

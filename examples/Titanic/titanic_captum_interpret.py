@@ -23,7 +23,7 @@ import json
 def get_titanic():
     """
     we now preprocess the data by converting some categorical features such as
-    gender, location of embarcation, and passenger class into one-hot encodings
+    gender, location of embarkation, and passenger class into one-hot encodings
     We also remove some features that are more difficult to analyze
     After processing, the features we have are:
     Age: Passenger Age
@@ -232,7 +232,7 @@ def layer_conductance(test_input_tensor):
     Now obtain the conductance values for all the test examples
     by calling attribute on the LayerConductance object.
 
-    LayerConductance also requires a target index for networks with mutliple outputs,
+    LayerConductance also requires a target index for networks with multiple outputs,
     defining the index of the output for which gradients are computed.
     Similar to feature attributions, we provide target = 1, corresponding to survival.
     LayerConductance also utilizes a baseline,
@@ -289,7 +289,7 @@ def neuron_conductance(test_input_tensor, neuron_selector=None):
     # We can now obtain the neuron conductance values for all the test examples by calling
     # attribute on the NeuronConductance object.
     # Neuron Conductance requires the neuron index in the target layer for which
-    # attributions are requested as well as the target index for networks with mutliple outputs,
+    # attributions are requested as well as the target index for networks with multiple outputs,
     # similar to layer conductance. As before, we provide target = 1,
     # corresponding to survival, and compute neuron conductance for neurons 0 and 10,
     # the significant neurons identified above.

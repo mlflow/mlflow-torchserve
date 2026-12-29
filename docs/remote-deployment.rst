@@ -87,7 +87,7 @@ Run the following script to start with the deployment process.
 
     python create_deployment.py --deployment_name mnist_test --registered_model_uri models:/mnist_classifier/1
 
-This comment will generate a `mnist_test.mar` file inside the `model_store` folder.
+This command will generate a `mnist_test.mar` file inside the `model_store` folder.
 
 Since, the model needs to be deployed on the remote torchserve, the mar file needs to be exposed as a public url. 
 
@@ -107,7 +107,7 @@ Open the browser and hit - `http://localhost:8000/mnist_test.mar <http://localho
 
 Or in the terminal do `wget` `http://localhost:8000/mnist_test.mar <http://localhost:8000/mnist_test.mar>`_
 
-The mnist.mar file will be downloaded. However, remote torchserve instance, doesnt understand the mar file hosted in localhost. 
+The mnist.mar file will be downloaded. However, remote torchserve instance doesn't understand the mar file hosted in localhost. 
 
 Download and unzip ngrok file from the following url - `https://ngrok.com/download <https://ngrok.com/download>`_
 
