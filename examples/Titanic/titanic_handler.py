@@ -68,7 +68,7 @@ class TitanicHandler(BaseHandler):
         self.initialized = True
 
     def preprocess(self, data):
-        """Basic text preprocessing, based on the user's chocie of application mode.
+        """Basic text preprocessing, based on the user's choice of application mode.
 
         Args:
             data (csv): The Input data in the form of csv is passed on to the preprocess

@@ -98,7 +98,7 @@ If needed, version number can also be explicitly mentioned as a config variable.
 
 Note:
 
-By default, the mlfow-torchserve plugin generates the mar file inside the "model_store" directory. If the model store directory is not present under the current folder, 
+By default, the mlflow-torchserve plugin generates the mar file inside the "model_store" directory. If the model store directory is not present under the current folder, 
 the plugin creates a new directory named "model_store" and generates the mar file inside it.
 
 if the torchserve is already running with a different "model_store" location, ensure to pass the "model_store" path with the "EXPORT_PATH" config variable (`-C 'EXPORT_PATH=<path-to-model-store>'`)

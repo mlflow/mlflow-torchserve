@@ -35,7 +35,7 @@ def predict(parser_args):
 
 
 if __name__ == "__main__":
-    parser = ArgumentParser(description="Iris Classifiation Model")
+    parser = ArgumentParser(description="Iris Classification Model")
 
     parser.add_argument(
         "--target",

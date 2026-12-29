@@ -135,7 +135,7 @@ class CIFAR10Classifier(
              output : Tensor output
              numrows : num of rows.
         Returns:
-             c_array : gird array
+             c_array : grid array
         """
         outer = torch.Tensor.cpu(output).detach()
         plt.figure(figsize=(20, 5))
@@ -156,7 +156,7 @@ class CIFAR10Classifier(
         return c_array
 
     def show_activations(self, x_var):
-        """Showns activation
+        """Shows activation
         Args:
              x_var: x variable
         """

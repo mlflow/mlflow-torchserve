@@ -279,7 +279,7 @@ class BertNewsClassifier(pl.LightningModule):
     def forward(self, input_ids, attention_mask=None):
         """
         :param input_ids: Input data
-        :param attention_maks: Attention mask value
+        :param attention_mask: Attention mask value
         :return: output - Type of news for the given news snippet
         """
         embedding_input = self.bert_model.embeddings(input_ids)

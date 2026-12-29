@@ -3,7 +3,7 @@
 The code, adapted from this [repository](http://chappers.github.io/2020/04/19/torch-lightning-using-iris/),
 This example illustrates the process of logging the model signature and performing validations during the deployment phase.
 The model is trained using all the IRIS dataset features namely sepal-length,sepal-width,petal-length,petal-width. On train completion, the model along with its signature is saved using `mlflow.pytorch.save_model`
-After deployment, the model first validates the input signature and predicts the test input as belonging to one of the IRIS flower species namely SETOSA` , `VERSICOLOR`, `VIRGINICA`.
+After deployment, the model first validates the input signature and predicts the test input as belonging to one of the IRIS flower species namely `SETOSA`, `VERSICOLOR`, `VIRGINICA`.
 
 ### Running the code
 
@@ -50,7 +50,7 @@ Run the following command to create a new deployment named `iris_classification`
 
 `python create_deployment.py --extra_files "index_to_name.json,model/MLmodel"`
 
-The default parameters are set in the create_deployment.py script. The arguments can be overriden by parser arguments. 
+The default parameters are set in the create_deployment.py script. The arguments can be overridden by parser arguments. 
 
 Note:
 mlflow-torchserve plugin generates the mar file inside the "model_store" directory. If the `model_store` directory is not present under the current folder, 

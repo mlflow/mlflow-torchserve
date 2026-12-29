@@ -1,6 +1,6 @@
 The examples in the folder illustrates training and deploying models using `mlflow-torchserve` plugin
 
-1.`BertNewClassification` - Demonstrates a workflow using a pytorch based BERT model.
+1.`BertNewsClassification` - Demonstrates a workflow using a pytorch based BERT model.
                             The example illustrates
                             <li> model training (fine tuning a pre-trained model) </li>
                             <li> logging of model,summary, parameters and extra files at the end of training    
@@ -15,10 +15,10 @@ The examples in the folder illustrates training and deploying models using `mlfl
 
 3.`IrisClassification` -  Demonstrates distributed training (DDP) and deployment using Iris Dataset and MLflow-torchserve plugin. This example illustrates the use of model signature.
 
-4.`Iris_TorchScript` -   Demonstrates saving TorchScript version of the Iris Classification model and deployment of the same using MLflow-torchserve plugin with `MLflow cli` commands  
+4.`IrisClassificationTorchScript` -   Demonstrates saving TorchScript version of the Iris Classification model and deployment of the same using MLflow-torchserve plugin with `MLflow cli` commands  
 
-5.`MNIST` - Demonstrates training of MNIST handwritten digit recognition and deployment of the model using MLflow-torchserve **python plugin** - This examples illustrates on registering the model to mlflow and deploying the model in remote torchserve instance.
+5.`MNIST` - Demonstrates training of MNIST handwritten digit recognition and deployment of the model using MLflow-torchserve **python plugin** - This example illustrates registering the model to mlflow and deploying the model in remote torchserve instance.
 
-6.`TextClassification` - Demonstrates training of TextClassification example and deployment of the model using using MLflow-torchserve **python plugin**  
+6.`TextClassification` - Demonstrates training of TextClassification example and deployment of the model using MLflow-torchserve **python plugin**  
 
 7.`Titanic` - Demonstrates training of titanic dataset using pytorch and deploying the model using mlflow-torchserve plugin. This example illustrates the validation using `captum` library.

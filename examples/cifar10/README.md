@@ -10,7 +10,7 @@ https://www.mlflow.org/docs/latest/tracking.html#storage
 
 This example, autologs the trained model and its relevant parameters and metrics into mlflow using a single line of code. 
 The example also illustrates how one can use the python plugin to deploy and test the model.
-Python scripts `create_deployment.py` and `predict.py` have been used for this purpose.
+Python scripts `create_deployment.py` and `inference.py` have been used for this purpose.
 
 Run the following command to train the cifar10 model
 
@@ -64,7 +64,7 @@ to save the inference output in file run the following command
 
 Following are the arguments which can be passed to predict_deployment script
 
-1. deployment name - `--deployment_name"`
+1. deployment name - `--deployment_name`
 2. input file path - `--input_file_path`
 3. path to write the result - `--output_file_path`
 
@@ -73,7 +73,7 @@ Following are the arguments which can be passed to predict_deployment script
 
 To perform explain request, run the following script
 
-`python inferene.py --inference_type explanation`
+`python inference.py --inference_type explanation`
 
 to save the explanation output in file run the following command
 

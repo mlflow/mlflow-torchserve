@@ -74,7 +74,7 @@ The prediction results will be printed in the console.
 
 Following are the arguments which can be passed to predict_deployment script
 
-1. deployment name - `--deployment_name"`
+1. deployment name - `--deployment_name`
 2. input file path - `--input_file_path`
 
 For example, to perform prediction on the second deployment which we created. Run the following command

@@ -189,7 +189,7 @@ class NewsClassifier(nn.Module):
 
     def startTraining(self, model):
         """
-        Initialzes the Traning step with the model initialized
+        Initializes the Training step with the model initialized
         :param model: Instance of the NewsClassifier class
         """
         history = defaultdict(list)
@@ -287,7 +287,7 @@ class NewsClassifier(nn.Module):
         :param model: Instance of the NewsClassifier class
         :param data_loader: Data loader for either test / validation dataset
         :result: output - Returns prediction results,
-                          prediction probablities and corresponding values
+                          prediction probabilities and corresponding values
         """
         model = model.eval()
 
